@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gato Saltarín</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#1b1b2f,#162447);
+    color:white;
+    text-align:center;
+}
+
+h1{
+    margin-top:40px;
+}
+
+.container{
+    margin-top:80px;
+}
+
+.cat{
+    font-size:120px;
+    display:inline-block;
+    transition: transform 0.4s;
+}
+
+.jump{
+    transform: translateY(-200px);
+}
+
+button{
+    margin-top:40px;
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#ff4c68;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff1e45;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🐱 Gato Saltarín</h1>
+<p>Presiona el botón para hacer saltar al gato</p>
+
+<div class="container">
+
+<div id="cat" class="cat">🐱</div>
+
+<br>
+
+<button onclick="jumpCat()">Hacer saltar al gato</button>
+
+</div>
+
+<script>
+
+function jumpCat(){
+
+let cat = document.getElementById("cat");
+
+cat.classList.add("jump");
+
+setTimeout(function(){
+    cat.classList.remove("jump");
+},400);
+
+}
+
+</script>
+
+</body>
+</html>
